@@ -256,7 +256,7 @@
               <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE</span>
             </div>
             <h3>Online Student Election Portal</h3>
-            <p class="m-desc">An online voting portal built for ELSA at the University of Benin, with PostgreSQL 18 functions and one-way triggers enforcing secret, single-transaction voting beneath a thin Flask tier. Deployed to a Linux VPS for the Nov 2026 election (400+ votes in a 2-hour window, zero app errors), where matric-only login prompted a candid post-incident report; now live as a synthetic-data demo.</p>
+            <p class="m-desc">An online voting portal built for the English and Literature department's student association (ELSA) at the University of Benin, with PostgreSQL 18 functions and one-way triggers enforcing secret, single-transaction voting beneath a thin Flask tier. Deployed to a Linux VPS for the Nov 2026 election (400+ votes in a 2-hour window, zero app errors), where matric-only login prompted a candid post-incident report; now live as a synthetic-data demo.</p>
             <ul class="spec">
               <li><b>ARCH</b> — Flask + Gunicorn over PostgreSQL 18 (51 migrations, 15 tables, strict 'self' CSP)</li>
               <li><b>SAFE</b> — zero direct table access for web roles; atomic cast_vote &amp; TOTP 2FA admin</li>
