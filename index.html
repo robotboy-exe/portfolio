@@ -93,6 +93,9 @@
     </div>
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
+        <span class="tk">Python</span><span class="tk-sep">//</span>
+        <span class="tk">Flask</span><span class="tk-sep">//</span>
+        <span class="tk">PostgreSQL</span><span class="tk-sep">//</span>
         <span class="tk">PHP</span><span class="tk-sep">//</span>
         <span class="tk">JavaScript (ES6+)</span><span class="tk-sep">//</span>
         <span class="tk">HTML/CSS3</span><span class="tk-sep">//</span>
@@ -105,6 +108,9 @@
         <span class="tk">Cloudflare Pages</span><span class="tk-sep">//</span>
         <span class="tk">WordPress</span><span class="tk-sep">//</span>
         <span class="tk">Webflow</span><span class="tk-sep">//</span>
+        <span class="tk">Python</span><span class="tk-sep">//</span>
+        <span class="tk">Flask</span><span class="tk-sep">//</span>
+        <span class="tk">PostgreSQL</span><span class="tk-sep">//</span>
         <span class="tk">PHP</span><span class="tk-sep">//</span>
         <span class="tk">JavaScript (ES6+)</span><span class="tk-sep">//</span>
         <span class="tk">HTML/CSS3</span><span class="tk-sep">//</span>
@@ -180,6 +186,9 @@
         <div class="sg rv">
           <h3 class="sg-head">Backend &amp; Data</h3>
           <ul class="chips">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>PostgreSQL</li>
             <li>PHP</li>
             <li>SQL &amp; Databases</li>
             <li>Serverless Functions</li>
@@ -197,6 +206,7 @@
         <div class="sg rv">
           <h3 class="sg-head">Platforms</h3>
           <ul class="chips">
+            <li>Linux VPS (Caddy)</li>
             <li>Cloudflare Pages</li>
             <li>WordPress</li>
             <li>Webflow</li>
@@ -218,7 +228,53 @@
 
       <div class="proj-flow">
 
-        <!-- PRJ-01 : featured -->
+        <!-- PRJ-01 : featured gallery unit -->
+        <article class="module featured rv">
+          <div class="m-media">
+            <div class="filmstrip" data-gallery aria-label="Online Student Election Portal screenshots">
+              <div class="fs-viewer">
+                <img class="fs-slide on" src="images/voting-site-ballot.webp" alt="Multi-screen voter ballot for President with progress steps, countdown timer, and candidate selection" />
+                <img class="fs-slide" src="images/voting-site-review.webp" alt="Ballot review screen listing selected candidates per position before final single-transaction submission" />
+                <img class="fs-slide" src="images/voting-site-verify.webp" alt="Public election verification page displaying live status, official timestamps, and published roster hashes" />
+                <img class="fs-slide" src="images/voting-site-login.webp" alt="Voter login screen for the synthetic-data portfolio demo with matric number input" />
+                <button class="fs-main" type="button" aria-label="Open current screenshot in the enlarged viewer"></button>
+                <button class="fs-arrow fs-prev" type="button" aria-label="Previous screenshot">◀</button>
+                <button class="fs-arrow fs-next" type="button" aria-label="Next screenshot">▶</button>
+                <span class="fs-hud mono"><b class="fs-count">01 / 04</b> FRAME</span>
+              </div>
+              <div class="fs-thumbs">
+                <button class="fs-thumb on" type="button" aria-pressed="true" aria-label="Show screenshot 1: multi-screen ballot"><img src="images/voting-site-ballot.webp" alt="" /><span class="n" aria-hidden="true">01</span></button>
+                <button class="fs-thumb" type="button" aria-pressed="false" aria-label="Show screenshot 2: ballot review screen"><img src="images/voting-site-review.webp" alt="" /><span class="n" aria-hidden="true">02</span></button>
+                <button class="fs-thumb" type="button" aria-pressed="false" aria-label="Show screenshot 3: public verification page"><img src="images/voting-site-verify.webp" alt="" /><span class="n" aria-hidden="true">03</span></button>
+                <button class="fs-thumb" type="button" aria-pressed="false" aria-label="Show screenshot 4: voter login screen"><img src="images/voting-site-login.webp" alt="" /><span class="n" aria-hidden="true">04</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="m-body">
+            <div class="m-top" style="padding:0 0 .8rem 0;border-bottom:0">
+              <span class="m-code">PRJ-01</span>
+              <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE</span>
+            </div>
+            <h3>Online Student Election Portal</h3>
+            <p class="m-desc">An online voting portal built for ELSA at the University of Benin, with PostgreSQL 18 functions and one-way triggers enforcing secret, single-transaction voting beneath a thin Flask tier. Deployed to a Linux VPS for the Nov 2026 election (400+ votes in a 2-hour window, zero app errors), where matric-only login prompted a candid post-incident report; now live as a synthetic-data demo.</p>
+            <ul class="spec">
+              <li><b>ARCH</b> — Flask + Gunicorn over PostgreSQL 18 (51 migrations, 15 tables, strict 'self' CSP)</li>
+              <li><b>SAFE</b> — zero direct table access for web roles; atomic cast_vote &amp; TOTP 2FA admin</li>
+              <li><b>PROD</b> — ran live on Ubuntu 24.04 VPS + Caddy HTTPS (400+ votes in 2h, zero login bugs)</li>
+              <li><b>TEST</b> — 1,348 pytest tests &amp; 36/36 security probes; nightly GPG-encrypted backups</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span><span>Flask</span><span>PostgreSQL</span><span>Caddy / Linux</span><span>AI Dev</span>
+            </div>
+            <div class="m-links">
+              <a href="https://elsaelections2026.xyz/" target="_blank" rel="noopener noreferrer">Live Demo <span class="arw" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/robotboy-exe/voting-site-public" target="_blank" rel="noopener noreferrer">Source Code <span class="arw" aria-hidden="true">↗</span></a>
+              <a href="https://github.com/robotboy-exe/voting-site-public/blob/master/docs/incident-nov-16-2026.md" target="_blank" rel="noopener noreferrer">Incident Report <span class="arw" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PRJ-02 : featured -->
         <article class="module featured rv">
           <div class="m-media">
             <div class="filmstrip" data-gallery aria-label="AI-Coached Screening Practice screenshots">
@@ -242,7 +298,7 @@
           </div>
           <div class="m-body">
             <div class="m-top" style="padding:0 0 .8rem 0;border-bottom:0">
-              <span class="m-code">PRJ-01</span>
+              <span class="m-code">PRJ-02</span>
               <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE · $0 STACK</span>
             </div>
             <h3>AI-Coached Screening Practice</h3>
@@ -263,7 +319,7 @@
           </div>
         </article>
 
-        <!-- PRJ-02 : featured gallery unit -->
+        <!-- PRJ-03 : featured gallery unit -->
         <article class="module featured rv">
           <div class="m-media">
             <div class="filmstrip" data-gallery aria-label="Markdown to Calendar screenshots">
@@ -287,7 +343,7 @@
           </div>
           <div class="m-body">
             <div class="m-top" style="padding:0 0 .8rem 0;border-bottom:0">
-              <span class="m-code">PRJ-02</span>
+              <span class="m-code">PRJ-03</span>
               <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE</span>
             </div>
             <h3>Markdown to Calendar</h3>
@@ -307,7 +363,7 @@
           </div>
         </article>
 
-        <!-- PRJ-03 : featured gallery unit -->
+        <!-- PRJ-04 : featured gallery unit -->
         <article class="module featured rv">
           <div class="m-media">
             <div class="filmstrip" data-gallery aria-label="Crypto Exchange Frontend screenshots">
@@ -331,7 +387,7 @@
           </div>
           <div class="m-body">
             <div class="m-top" style="padding:0 0 .8rem 0;border-bottom:0">
-              <span class="m-code">PRJ-03</span>
+              <span class="m-code">PRJ-04</span>
               <span class="m-status"><span class="led led-amb" aria-hidden="true"></span>VIDEO</span>
             </div>
             <h3>Crypto Exchange Frontend (WordPress)</h3>
@@ -351,7 +407,7 @@
           </div>
         </article>
 
-        <!-- PRJ-04 : wide unit -->
+        <!-- PRJ-05 : wide unit -->
         <article class="module featured rv">
           <div class="m-media">
             <figure style="height:100%">
@@ -360,7 +416,7 @@
           </div>
           <div class="m-body">
             <div class="m-top" style="padding:0 0 .8rem 0;border-bottom:0">
-              <span class="m-code">PRJ-04</span>
+              <span class="m-code">PRJ-05</span>
               <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE</span>
             </div>
             <h3>SaaS Landing Page (Webflow)</h3>
@@ -379,10 +435,10 @@
 
         <div class="proj-grid">
 
-          <!-- PRJ-05 -->
+          <!-- PRJ-06 -->
           <article class="module rv">
             <div class="m-top">
-              <span class="m-code">PRJ-05</span>
+              <span class="m-code">PRJ-06</span>
               <span class="m-status"><span class="led led-amb" aria-hidden="true"></span>REPO</span>
             </div>
             <figure>
@@ -398,10 +454,10 @@
             </div>
           </article>
 
-          <!-- PRJ-06 -->
+          <!-- PRJ-07 -->
           <article class="module rv">
             <div class="m-top">
-              <span class="m-code">PRJ-06</span>
+              <span class="m-code">PRJ-07</span>
               <span class="m-status"><span class="led" aria-hidden="true"></span>LIVE</span>
             </div>
             <figure>

@@ -48,7 +48,7 @@ The site is fully responsive, accessible, and dark-mode ready, built with semant
 
 * 🖼️ **Interactive Galleries**
 
-  * Filmstrip galleries for the AI-Coached, Markdown to Calendar, and WordPress crypto projects
+  * Filmstrip galleries for the Online Student Election Portal, AI-Coached, Markdown to Calendar, and WordPress crypto projects
   * Thumbnail strip plus prev/next controls
   * Keyboard navigation and an enlarged lightbox `<dialog>` with focus return
 
@@ -95,6 +95,7 @@ Planned additions and improvements:
 
 | Project                                  | Description                                                                                             | Tech                               |
 | ---------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| **Online Student Election Portal**       | Single-server election app with PostgreSQL 18 vote-integrity triggers, Flask tier, TOTP admin, and Caddy HTTPS | Python, Flask, PostgreSQL, Caddy, AI Dev |
 | **AI-Coached Screening Practice**        | Timed teamwork-prompt practice with Whisper + LLM Micro-Coach scoring, on a $0 Cloudflare Pages stack    | JavaScript, AI Dev, Cloudflare, Groq |
 | **Markdown to Calendar**                 | Paste markdown to fill a Google Calendar, preview first, recalculate around fixed blocks, clean up by range | Python, Flask, Google Calendar API, OAuth PKCE |
 | **Institutional Management & Learning Platform** | Role-driven web app for Admin/Student/Prospect workflows with PHP auth and admissions pipeline   | PHP, SQL, AI Dev, JavaScript       |
@@ -154,6 +155,10 @@ portfolio/
 │   ├── screening-practice-practice.webp
 │   ├── screening-practice-setup.webp
 │   ├── screening-practice-complete.webp
+│   ├── voting-site-ballot.webp
+│   ├── voting-site-review.webp
+│   ├── voting-site-verify.webp
+│   ├── voting-site-login.webp
 │   ├── wp-screenshot1.webp
 │   ├── wp-screenshot2.webp
 │   ├── wp-screenshot3.webp
